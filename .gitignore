@@ -1,0 +1,9 @@
+# Roblox Studio files
+*.rbxl
+*.rbxlx
+
+# Rojo
+*.sourcemap.json
+
+# OS
+.DS_Store

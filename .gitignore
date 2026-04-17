@@ -7,3 +7,6 @@
 
 # OS
 .DS_Store
+
+# Rojo plugin binary (install via Studio, not source)
+rojo.rbxm
